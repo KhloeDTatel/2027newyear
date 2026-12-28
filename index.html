@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Year 2027, Lablabb!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Quicksand:wght@500;600;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+    <audio id="bgm" src="audio/bgm.mp3" loop preload="auto"></audio>
+    <section id="cover" class="cover active">
+        <div class="cover-card">
+            <span class="badge">For my lablabb :3</span>
+
+            <div class="polaroid cover-polaroid">
+                <span class="tape tape-tl"></span>
+                <span class="tape tape-br"></span>
+                <img src="images/Self_Photo_Studio_1791625420144_color.png" alt="Us" id="cover-photo" />
+                <p class="caption">One of my fave photo of us ♡</p>
+            </div>
+
+            <h1 class="cover-title">HAPPY HAPPYY New Year lablabb !! &gt;//&lt;</h1>
+            <p class="cover-sub">
+                Here's a simple, little notebook that I want to share with u for our monthsary and New Year 2027. I hope
+                you like it (˶˃ ᗜ ˂˶)
+            </p>
+
+            <form id="unlock-form" class="unlock-form" autocomplete="off">
+                <label for="pass-input" class="pass-label">
+                    But first... <br>
+                    How many months are we together na?(ㅅ´ ˘ `)
+                </label>
+                <input type="text" id="pass-input" class="pass-input" placeholder="Type your answer..." required />
+                <p id="pass-error" class="pass-error hidden" role="alert"></p>
+                <button type="submit" class="btn-primary">Unlock ✦</button>
+            </form>
+        </div>
+    </section>
+
+    <main id="notebook-app" class="notebook-app hidden">
+        <header class="top-bar">
+            <button id="back-to-cover" class="btn-ghost">← Exit</button>
+            <span class="top-title">For mi beloved lablabb ˗ˋˏ ♡ ˎˊ˗</span>
+            <button id="music-toggle" class="btn-ghost music-btn" aria-label="Toggle music">🔇 Music</button>
+        </header>
+
+        <nav class="tabs" role="tablist" aria-label="Notebook Chapters">
+            <button class="tab active" data-tab="newyear" role="tab">🎆 New Year</button>
+            <button class="tab" data-tab="monthsary" role="tab">💌 27th motmot</button>
+            <button class="tab" data-tab="patience" role="tab">🫶 WUVV</button>
+            <button class="tab" data-tab="goofy" role="tab">🤪 Goofy lablabb</button>
+        </nav>
+
+        <div class="notebook-shell">
+            <div class="spiral-rings" aria-hidden="true"></div>
+
+            <article id="tab-newyear" class="page active">
+                <div class="page-header">
+                    <span class="page-date">January 1, 2027</span>
+                    <h2>HAPPY HAPPPY HAPPPY NEW YEAR LABLAB KOOO!!</h2>
+                </div>
+
+                <div class="letter-body">
+                    <p class="ascii-art">⠀⠀⢀⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+                        ⠀⠀⠀⠀⠀⠔⠶⠒⠉⠈⠸⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+                        ⠀⠀⠀⠀⠀⠪ ⡠⠁⠀⠀⠀⠀⠀⠀⠀⢀⣀⣠⣤⣤⣤⣤⣤⣄⣀⣀⣀⣀⣀⣀⣀⠀⠀⠀⠀⠀
+                        ⠀⠀⠀⠀⠀⠀⠀⠈⠉⠀⠀⠀⣰⣶⣶⣦⠶⠛⠋⠉⠀⠀⠀⠀⠀⠀⠀⠉⠉⢷⡔⠒⠚⢽⠃⠀⠀⠀⠀
+                        ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣰⣿⡿⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠐⢅⢰⣾⠀⠀⠀⠀⠀
+                        ⠀⠀⠀⠀⠀⠀⣀⡴⠞⠛⠉⣿⠏⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠙⣧⠀⠀⠀⠀⠀
+                        ⠀⣀⣀⣤⣤⡞⠋⠀⠀⠀⢠⡏⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠸⡇⠀⠀⠀⠀
+                        ⢸⡏⠉⣴⠏⠀⠀⠀⠀⠀⢸⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⠀⠀⠀⠀
+                        ⠈⣧⢰⠏⠀⠀⠀⠀⠀⠀⢸⡆⠀⠀⠀⠀⠀⠀⠀⠀⠰⠯⠥⠠⠒⠄⠀⠀⠀⠀⠀⠀⢠⠀⣿⠀⠀⠀⠀
+                        ⠀⠈⣿⠀⠀⠀⠀⠀⠀⠀⠈⡧⢀⢻⠿⠀⠲⡟⣞⠀⠀⠀⠀⠈⠀⠁⠀⠀⠀⠀⠀⢀⠆⣰⠇⠀⠀⠀⠀
+                        ⠀⠀⣿⠀⠀⠀⠀⠀⠀⠀⠀⣧⡀⠃⠀⠀⠀⠱⣼⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠠⣂⡴⠋⠀⣀⡀⠀⠀
+                        ⠀⠀⢹⡄⠀⠀⠀⠀⠀⠀⠀⠹⣜⢄⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠒⠒⠿⡻⢦⣄⣰⠏⣿⠀⠀
+                        ⠀⠀⠀⢿⡢⡀⠀⠀⠀⠀⠀⠀⠙⠳⢮⣥⣤⣤⠶⠖⠒⠛⠓⠀⠀⠀⠀⠀⠀⠀⠀⠀⠑⢌⢻⣴⠏⠀⠀
+                        ⠀⠀⠀⠀⠻⣮⣒⠀⠀⠀⠀⠀⠀⠀⠀⠀⠸⣧⣤⣀⣀⣀⣤⡴⠖⠛⢻⡆⠀⠀⠀⠀⠀⠀⢣⢻⡄⠀⠀
+                        ⠀⠀⠀⠀⠀⠀⠉⠛⠒⠶⠶⡶⢶⠛⠛⠁⠀⠀⠀⠀⠀⠀⠀⢀⣀⣤⠞⠁⠀⠀⠀⠀⠀⠀⠈⢜⢧⣄⠀
+                        ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣸⠃⠇⠀⠀⠀⠀⠀⠀⠀⠀⠈⠛⠉⢻⠀⠀⠀⠀⠀⠀⠀⢀⣀⠀⠀⠉⠈⣷
+                        ⠀⠀⠀⠀⠀⠀⠀⣼⠟⠷⣿⣸⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⠲⠶⢶⣶⠶⠶⢛⣻⠏⠙⠛⠛⠛⠁
+                        ⠀⠀⠀⠀⠀⠀⠀⠈⠷⣤⣀⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⠀⠀⠀⠉⠛⠓⠚⠋⠀⠀⠀⠀⠀⠀
+                        ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠻⣟⡂⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡟⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+                        ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⢹⡟⡟⢻⡟⠛⢻⡄⠀⠀⣸⠇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+                        ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠷⠧⠾⠀⠀⠀⠻⣦⡴⠏⠀⠀⠀⠀⠀⠀⠀⠀⠀</p>
+                    <p>AAAAAAA HAPPYYY NEW YEAR LABLAB KOOO \(^O^)/ Ang bilis talaga ng panahon pag ikaw kasama ko
+                        lablab, isipin mo we're going 3rd yr na, both anniv and in college tas now 19 na ako, 20 ka...
+                        and we're welcoming 2027 together!! Still, i have lots to say hehe. Looking back, lakas pa rin
+                        talaga ng tama ko pagdating sayo &gt;:33... normally im the independent and logical thinker sa
+                        lahat ng bagay, pero pagdating sayo nawawala lahat yun and i js wanna be a bebi, so I js be in
+                        cutie patootie mode.... hehe. Parehas tayo natatanggalan angas sa embrace ng isat isa wahhh, and
+                        honestly ikaw talaga yung safespace, diary, at haven ko where i feel completely defenseless and
+                        loved:))</p>
+                    <p>Thankyouu THANKYOUUU so much lablab ko for always understanding me, kahit sa mga times na
+                        nagiging cold me, nagkukulang sa updates, o nawawala for hours minsan kasi busy sa tasks. Minsan
+                        nagguilty talaga ako kasi i feel like not enuf pinapakita ko compared sa lahat ng unconditional
+                        love at sacrifices na binibigay mo satin:(( Kaya this 2027, my wish is to be braver, stronger
+                        and be a loyal wifey mo... para satin ofc...I still pray for us to be stronger, closer, and
+                        accept more eachother. more kisses, more huggies, at more i love yous from me to you and vice
+                        versa. I want to pamper you more and how you how much I love you, and I want to be the best
+                        partner for you lablab ko:')' I SHALLPAMPER U WITH WUBBB SO MUCH THAT U CANT TAKEE.. still, I
+                        hope and wishesh na na u wont hesitate to be open parin sakin and tell me what you need sakin,
+                        and what you want me to do for you lablab ko. I know na minsan nahihirapan ka sa mga tasks mo
+                        too:&lt;&lt;, and minsan hindi mo masabi sakin agad kasi u hope you'll not be a burden sakin pa,
+                        but I hope na kahit papaano lablab ah, u know na nandito lang ako palagi for you, and I will
+                        always be here to listen and support you in any way I can, because you're my partner, my love,
+                        and my future husband. I want to take care of u too, like the way u take care of me.</p>
+                    <p>Sana this 2027 mas matupad na natin yung mga hindi natin nagawa dati lablab, like gala sa MOA,
+                        makapag-swimming na tayo, mas madalas na mall datessss, and more bonding with our fams!! Cheers
+                        to our 2027 lablab, my partner, my baby, and my future husbanddd~~!!!! Closer na naman tayo sa
+                        wedding day natin MWAHHHHH( ˊ ᵕ ˋ )♡💕❤️ I loveeee you sooooo much lablab ko, hindi na talaga
+                        kita papakawalan pa(っ˘з(˘⌣˘ )</p>
+                </div>
+
+                <div class="sticky-note">
+                    <strong>2027 Wish:</strong> More dates, stronger us, face another year togetherrrr still, and more
+                    freedom for us to expresss our love.
+                </div>
+
+                <div class="mini-gallery" data-section="newyear"></div>
+            </article>
+
+            <article id="tab-monthsary" class="page">
+                <div class="page-header">
+                    <span class="page-date">Chapter 27</span>
+                    <h2>Happy 27th Monthsary ૮꒰ ˶&gt; ༝ &lt;˶꒱ა♡</h2>
+                </div>
+
+                <div class="letter-body">
+                    <p>HAPPYYY 27TH MONTHSARYYYYY SATIN LABLABB!! Gulatin mo nga sila dyan sabihin mo motmot natin and
+                        27 months na tayo BWHAHAHAHA. Two years and three months na tayo, my Thomas :33, and upon
+                        looking back, ang ganda talaga ng story natin...hindi minadali, hindi naging mali yung decisions
+                        natin, and thats why we hab a beri gud foundation of relationship na fostering eachother
+                        :&gt;&gt; Sobrang proud ako satin kasi nakaya mong panindigan ako even nung times na hindi pa
+                        favorable yung situation satin dati, tas ngayon DIBAAA nakakapagdate na tayo freely and
+                        nakakasama na rin ako sa bonding nyo ng fam mo ':&gt; TYSM FOR BEING BRAVE FOR ME AND US LABLAB
+                        KO, I LOVE YOUUUU SOOOOOMUCHHHHIEE(っ˘з(˘⌣˘ )</p>
+                    <p>Dati pinagppray lang natin na sana makasama na tayo ng mas madalas, and now we can finally do
+                        that lablab ko hihi. I hope this 2027, mas madalas na tayong makasama at makapagdate sa malls
+                        man, park, galaan, we both see more beauty of this worldd and sanaa more bonding with our fams
+                        together. I hope we can make more memories together and make our relationship stronger and
+                        happier than ever before po.</p>
+                    <p>Wala na akong hihilingin pa kundi stay healthy tayo and keep this relationship strong until our
+                        last breath hihi. Hindi po kita ipagpapalit kasi no matter what flaws u think u have (also my
+                        flaws na u accepted po), you are perfect na para sakin:(( I WUVV UUUU SOOOOOO MUCHH my one and
+                        only MANGGGG THOMASSSS, happy 27th month ulittt!!~</p>
+                </div>
+
+                <div class="mini-gallery" data-section="monthsary"></div>
+            </article>
+
+            <article id="tab-patience" class="page">
+                <div class="page-header">
+                    <span class="page-date">Random appreciation notes</span>
+                    <h2>Thankyou for always being patient, loving, goofy, loyal, and being a good parter w MIIII</h2>
+                </div>
+
+                <div class="letter-body">
+                    <p>More than my thankyous could ever be said po, deserve mo talaga tong page na to lablab ko kasi
+                        super superr pinagpapasensyahan mo ako palagi. Alam ko namang hindi ako madaling intindihin
+                        minsan, pero walang sawa and may MAHABA kang patience sakin:)), love conquered ur anger issues
+                        pagdating saken talaga hays (˵ ¬ᴗ¬˵)</p>
+                </div>
+
+                <ul class="journal-list">
+                    <li><strong>Pag may outburst or masama loob ko:</strong> Eto yung something na unique ka for me
+                        lablab..hindi mo aq sinisisi, u don't force your own opinion, at napapansin mo agad pag masama
+                        loob ko. You're good at reading my mood and handling it so well na hindi lumalala yung usapan,
+                        naaayos pa natin thankfullllyuuu(⁠´⁠∩⁠｡⁠•⁠ ⁠ᵕ⁠ ⁠•⁠｡⁠∩⁠`⁠)</li>
+                    <li><strong>Pag nag-aaway tayo (parang bata lang aq pinapagalitan｡⁠:ﾟ⁠(⁠;⁠´⁠∩⁠`⁠;⁠)ﾟ⁠:⁠｡):</strong>
+                        Kahit magkaaway tayo, pinapakita mo pa rin sa actions mo yung care, you dont gimme cold
+                        shoulder, and you still make me feel loved and safe kahit nagagalit ako sayo... Thankyou for
+                        being patient and understanding even if i get stubborn to express myself minsan lablabb.</li>
+                    <li><strong>Pag busy aq sa tasks or hindi agad nakakapag-reply:</strong> Thankyou kasi super superr
+                        pinagpapasensyahan mo aq at inuunderstand pag may ibang tasks aq, while still supporting me
+                        physically, emotionally, financially, and spiritually sa acads at dreams ko(⁠≧⁠▽⁠≦⁠)</li>
+                </ul>
+
+                <div class="mini-gallery" data-section="patience"></div>
+            </article>
+
+            <article id="tab-goofy" class="page">
+                <div class="page-header">
+                    <span class="page-date">Hall of Fame</span>
+                    <h2>Goofy wubwubb &amp; a u moments</h2>
+                </div>
+
+                <div class="polaroid-grid" data-section="goofy"></div>
+            </article>
+        </div>
+    </main>
+
+    <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true">
+        <div class="lightbox-card">
+            <button id="close-lightbox" class="close-btn" aria-label="Close">×</button>
+            <img id="lightbox-img" src="" alt="" />
+            <p id="lightbox-caption"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
